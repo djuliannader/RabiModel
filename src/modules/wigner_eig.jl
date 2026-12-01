@@ -31,7 +31,7 @@ Psimarginals(v) = Psimarginals(v...)  # denominator accepts a vector
 function wigner_eigenstate(Nmax,om,r,lambda,delta,eta,psi,k,L,d)
   bc=FockBasis(Nmax)
   ba=SpinBasis(1//2)
-  x = [-L:0.1:L;]
+  x = [-L:d:L;]
   xm = x/r^(1/2)
   ham=diagonalization.hamiltonian(Nmax,om,r,lambda,delta,eta,psi)
   evs=eigvecs(ham)

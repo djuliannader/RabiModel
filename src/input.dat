@@ -9,7 +9,7 @@ Parameter (1) for JC, (0) for QRM  or (-1) for Anti JC (Float)
 lambda, assymetry bias (Float) 
 0.0    
 g, coupling strength (Float)
-1.5
+0.9
 psi, phase parameter (Float) 
 0.0
 Flag, 1 for spectrum 2 for dynamics 3 for stationary states (Integer)

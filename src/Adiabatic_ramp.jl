@@ -10,22 +10,22 @@ using .diagonalization
 
 n=60                 # Size of the Fock basis
 om=1.0               # Bosonic frequency
-r=20.0               # Qubit frequency
+r=10.0               # Qubit frequency
 delta=0.0            # Parameter (-1,0,1) for (AJC,QRM,JC)
 phi=0.0              # Phase 
 lambda0=0.0           # Initial assymetry bias
-lambda1=0.05           # Final assymetry bias
+lambda1=0.0            # Final assymetry bias
 g0=0.0               # Initial Coupling strength
-g1=1.20              # Final Coupling strength
-tl = [i for i in 0:10:90]    # list of times for tracking the state during the ramp
+g1=0.75              # Final Coupling strength
+tl = [i for i in 0:10:100]    # list of times for tracking the state during the ramp
 tl2 = [0.0]          # list of times for tracking the state after the ramp
 L=10.0               # Size of the phase space
 d=0.025                # Size of the grid of the phase space
 k=1                  # Initial eigenstate of H0
 kf = 1               # Target Floquet state
 acc = 1e-22          # Accuracy for the differential equation
-kb = 0.0040          # Boxsonic loss
-kq = 0.0008          # qubit relaxation
+kb = 0.001          # Boxsonic loss
+kq = 0.000           # qubit relaxation
 
 #------------- Perform calculations---------------------------#
 aop = diagonalization.anhilation(n)
