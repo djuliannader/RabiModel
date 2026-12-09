@@ -27,6 +27,8 @@ This repository provides codes and data for the papers
 
 - Towards controlling discrete and continuous Wigner negativity in qubit-oscillator systems, by D. J. Nader
 
+  For data and figures navigate to Figures/ControllingNegativity2026
+
 The repository is currently being developed; please await its completion.
 The Mathematica notebooks, necessary to recreate the Figures of the articles can be found in the directory Figures/
 
