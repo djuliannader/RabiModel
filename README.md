@@ -49,41 +49,41 @@ To run the code, navigate to the /src folder and execute the corresponding file:
 
 - Stationary and Floquet states
 
-Edit the parameters in input.dat and run:
+  Edit the parameters in input.dat and run:
 
-```bash
-julia main.jl
-```
+  ```bash
+  julia main.jl
+  ```
 
 - Survival amplitude of quench dynamics
 
-Edit the parameters directly in the file main_dqpts.jl and run:
+  Edit the parameters directly in the file main_dqpts.jl and run:
 
 
-```bash
-julia main_dqpts.jl
-```
+  ```bash
+   julia main_dqpts.jl
+   ```
 
 - Survival amplitude of quench dynamics with an initial thermal state and under dissipation
 
-Edit the parameters directly in the file  main_dqpts_thermal.jl and run:
+  Edit the parameters directly in the file  main_dqpts_thermal.jl and run:
 
-```bash
-julia main_dqpts_thermal.jl
-```
+  ```bash
+  julia main_dqpts_thermal.jl
+  ```
 
 - Adiabatic ramp for the preparation of Floquet states
 
-Edit the parameters directly in the file Floquet_ramp.jl and run:
+  Edit the parameters directly in the file Floquet_ramp.jl and run:
 
-```bash
-julia Floquet_ramp.jl
-```
+  ```bash
+  julia Floquet_ramp.jl
+  ```
 
 - Adiabatic ramp for the preparation of stationary states
 
-Edit the parameters directly in the file Adiabatic_ramp.jl and run:
+  Edit the parameters directly in the file Adiabatic_ramp.jl and run:
 
-```bash
-julia Adiabatic_ramp.jl
-```
+  ```bash
+  julia Adiabatic_ramp.jl
+  ```
