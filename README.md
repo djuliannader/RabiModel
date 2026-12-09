@@ -17,8 +17,12 @@ This repository provides codes and data for the papers
 
 - Resonance-induced quantum non-Gaussian states below criticality, by D. J. Nader, P. Stransky, J. Chavez, P. Cejnar and R. Filip.  https://doi.org/10.48550/arXiv.2611.22640
 
+  For data and figures navigate to Figures/Floquet2026
+
 
 - Dynamical quantum phase transitions from relative negativity of Wigner function, by D. J. Nader, J. Novotny, P. Stransky, P. Cejnar and R. Filip. https://doi.org/10.48550/arXiv.2611.35918
+
+  For data and figures nativate to Figures/DQPTS2026
 
 
 - Towards controlling discrete and continuous Wigner negativity in qubit-oscillator systems, by D. J. Nader
@@ -60,7 +64,7 @@ Edit the parameters directly in the file main_dqpts.jl and run:
 julia main_dqpts.jl
 ```
 
-- Survival amplitude of quench dynamics with an initial thermal state
+- Survival amplitude of quench dynamics with an initial thermal state and under dissipation
 
 Edit the parameters directly in the file  main_dqpts_thermal.jl and run:
 
@@ -76,7 +80,7 @@ Edit the parameters directly in the file Floquet_ramp.jl and run:
 julia Floquet_ramp.jl
 ```
 
-- Adiabatic ramp for the transference of quantumness
+- Adiabatic ramp for the preparation of stationary states
 
 Edit the parameters directly in the file Adiabatic_ramp.jl and run:
 
